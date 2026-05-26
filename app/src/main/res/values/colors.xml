@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="news_text_primary">#1B1F24</color>
+    <color name="news_text_secondary">#56616F</color>
+    <color name="news_text_tertiary">#7A8594</color>
+    <color name="news_status_text">#F8FAFC</color>
+</resources>
